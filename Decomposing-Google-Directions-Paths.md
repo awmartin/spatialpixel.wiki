@@ -1,5 +1,9 @@
 ![](http://spatialpixel.s3.amazonaws.com/examples/slippymapper/google-directions-decomposition.png)
 
+Shows how to access the original points returned by the Google Directions API for a single route. This uses the `.locations` property on the `SlippyLayer` instance typically used to draw Google Directions results.
+
+This requires `spatialpixel` libraries v0.4.0 or later.
+
 ```python
 import spatialpixel.mapping.slippymapper as slippymapper
 import spatialpixel.google.directions as directions
